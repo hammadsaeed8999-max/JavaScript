@@ -1,0 +1,11 @@
+======= Chapter:11 Comparison operators=======
+Comparison Operators are used to compare two values in JavaScript. They check whether a condition is true or false and return a Boolean value (true or false).
+Types of Comparison Operators 
+1. Equal to (==)
+2. Strict equal to (===) 
+3. Not equal to (=!)
+4. Strict not equal to (!==) 
+5. Greater than (>)
+6. Less than (<)
+7. Greater than or equal to (>=) 
+
