@@ -23,7 +23,7 @@ Types of Data Types in JavaScript:
     Symbol: Used to create unique values.
 ==============================================================================================
 Consol Function
-
+Console is a tool in JavaScript that is used to display messages, values, and errors for testing and debugging code.
 
 ============================================================================================
 Nested if
